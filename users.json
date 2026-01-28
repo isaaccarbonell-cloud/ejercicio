@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "username": "Isaac",
+        "password": 1234
+    },
+    {
+        "username": "Carbonell",
+        "password": 1234,
+        "id": 2
+    },
+    {
+        "username": "Almansa",
+        "password": 1234,
+        "id": 3
+    }
+]
